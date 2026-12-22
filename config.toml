@@ -1,0 +1,40 @@
+# Input revisions and file hashes used by scripts/setup_data.py.
+
+[official]
+repository = "https://github.com/field-matters/ST2027.git"
+revision = "298e479ed13b6c9a8474b5303ff00ff53e3a4635"
+directory = "data/ST2027-main"
+
+[official.sha256]
+"data/phase_1/st_phase_1_dev.csv" = "455e8cf69c6f7df3b46eaf7bfb4b53177e5a0a998566cd14fc6686a799952d90"
+"data/phase_2/amis/dev_amis.csv" = "9b94e49274c43f61b04179f5fd0190d3f5cbb5cefd739e678d821341ee44d5b7"
+"data/phase_2/even/dev_even.csv" = "679504da59329e8a73cc4aab4dfe5dd9e11d9e4bceb16baea25aa711a2f71348"
+"data/phase_2/japhug/dev_japhug.csv" = "e57540627a29e9b45c95689574b1e0c30dae23e723deaadbac73c09d5fce59b9"
+"data/phase_2/japhug/train_japhug.csv" = "5dd3ecd7a0435a50b5eaebfae95733e46a2e1d4b7d7a69b5fcc0cd26b331b6b9"
+"data/phase_2/mukri_kurdish/dev_mukri.csv" = "2183f0e24c285d0fc886e4e06128ce1cd675452d20cc265c584a66d8086f624f"
+"data/phase_2/tsou/dev_tsou.csv" = "8a833b101033d8088096c38a0b5a8e74a3072f14e6e12e3ffa49288938d53e06"
+"data/phase_3/existing_set/existing_set_test.csv" = "75f5ed4e3e5505e75ce15cea639eb2dbb168ff0d06d7ad23b1314e4d2d0b9678"
+"data/phase_3/new_set/new_set_test.csv" = "f8faba0f02ea7e8b5b97ad05b83a196931e8345c849ab00d5273a8d1145e88c6"
+"data/surprise/dev_sakha.csv" = "1843b541d8aa7fe2efa2fdeca1351e8ac2e903f1e7793e026414156f5ccb3e78"
+"data/surprise/dev_shughni.csv" = "6785db68724e4d0febbe41680ffb95a6093e384154c0338ab8da85e417498532"
+"data/surprise/sakha_test.csv" = "2cf05bb9a227220de664147b7aa2164c72f7ff5debcfcbb4ecaa2d22ecf3a438"
+"data/surprise/shughni_test.csv" = "702bbbd3007cb594d3b88c20b20852c1b648a67b8653e99b12f84ec0dbbf736c"
+"evaluation.py" = "460d610f53bdd312ac9e8b99a269a877deae9722a6b060730db99651475305ff"
+
+[corpora.polygloss]
+repository = "lecslab/polygloss-corpus"
+revision = "119dc241c6636e5ddee012688e3199c751c98cc0"
+directory = "data/polygloss-corpus"
+
+[corpora.polygloss.sha256]
+"data/dev-00000-of-00001.parquet" = "7c74824ac95031632f7417ce1a5884eb354e712f58f8132aefc615e92682c782"
+"data/test-00000-of-00001.parquet" = "51afd58590a6fef2304627a5551dfc2cfca1b6f83e6f48b85bb872a06f95e485"
+"data/train-00000-of-00001.parquet" = "f7efb232a1428ed9a0ab9f287b1833c3f73dc14dc4993da3734430ba20db0fcb"
+
+[corpora.glosslm]
+repository = "lecslab/glosslm-corpus"
+revision = "083d1c346597c55283e8d55e3447842c130362a2"
+directory = "data/glosslm-corpus"
+
+[corpora.glosslm.sha256]
+"data/train-00000-of-00001.parquet" = "c476297495f67c26141dac1619e8d960569f0f13a305117ba0d0eff948e661ee"

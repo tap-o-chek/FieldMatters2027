@@ -1,0 +1,26 @@
+# Keep the public repository limited to source and documentation.
+/*
+!/.gitignore
+!/.env.example
+!/README.md
+!/requirements.txt
+!/config.toml
+!/scripts/
+/scripts/*
+!/scripts/*.py
+
+# Protect nested paths as well.
+**/.env
+**/.env.*
+!/.env.example
+**/__pycache__/
+**/.ipynb_checkpoints/
+**/.DS_Store
+*.py[cod]
+*.log
+*.parquet
+*.safetensors
+*.ckpt
+*.pt
+*.bin
+*.zip

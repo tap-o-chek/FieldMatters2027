@@ -1,0 +1,8 @@
+accelerate==1.16.0
+glossing==1.0.9
+huggingface-hub==2.4.0
+peft==0.22.0
+pyarrow==26.0.1
+safetensors==0.8.0
+torch==2.15.0
+transformers==5.24.0
